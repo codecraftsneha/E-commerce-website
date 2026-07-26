@@ -1,0 +1,53 @@
+.head{
+    display:flex;
+    justify-content: center;
+    border-radius: 10px;
+    height:400px;
+  }
+  .head img{
+    display:flex;
+    justify-content: center;
+    border:1px solid black;
+    max-width:2000px;
+    width:95%;
+    height:400px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .head .new_arr{
+    position: absolute;
+    left:100px;
+    top:180px;
+    color: #eb6c53;
+    font-size: 18px;
+  }
+  .head .elevate{
+    position: absolute;
+    left:100px;
+    top:205px;
+    font-size: 50px;
+  }
+  .head .para{
+    position: absolute;
+    left:110px;
+    top:325px;
+  }
+  .head .ahref{
+    position: absolute;
+    left:130px;
+    top:400px;
+    border:1px solid black;
+    border-radius:25px ;
+    background-color: black;
+    color:white;
+    width:140px;
+    height:40px;
+    text-decoration: none;
+    margin-left: 10px;
+  }
+  .head .ahref span{
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+    align-items: center;
+  }

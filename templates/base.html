@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="{{url_for('static',filename='base.css')}}">
+    {% block link %}
+    {% endblock %}
+    <title>
+        {% block title %}
+        {% endblock %}
+    </title>
+</head>
+<body>
+    <div class="head_container">
+        <div class="left">
+            <h2>SHOPCART</h2>
+        </div>
+        <div class="middle">
+            <div class="one_middle">
+                <label for="catogories"></label>
+            <select id="categories" required>
+                <option value="" disabled selected>All Catogries</option>
+                <option value="General Market">General Market</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Electronic">Electronic</option>
+                <option value="Home Decor">Home Decor</option>
+            </select>
+            </div>
+            <div class="two_middle">
+                <input type="text" placeholder="Search for product...">
+                <div class="searchicon"><i class="fa-brands fa-sistrix"></i></div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="link">
+                <a href=""><i class="fa-regular fa-heart"></i>Wishlist</a>
+                <a href=""><i class="fa-regular fa-circle-user"></i>Account</a>
+                <a href=""><i class="fa-solid fa-cart-arrow-down"></i>Cart</a>
+            </div>
+            <div class="symbol">
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-regular fa-circle-user"></i></a>
+                <a href=""><i class="fa-solid fa-cart-arrow-down"></i></a>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="base-container">
+        <div class="hamburger">
+            <span class="hum">☰</span>
+            <a href=""><span class="browse">Browse Catogries</span></a>
+        </div>
+        <div class="all">
+            <div class="home">
+                <a href="{{url_for('home_page')}}">Home</a>
+            </div>
+            <div class="shop">
+                <a href="">Shop</a>
+            </div>
+            <div class="categories">
+                <a href="" >Categories</a>
+            </div>
+            <div class="deals">
+                <a href="">Deals</a>
+            </div>
+            <div class="new">
+                <a href="">New Arrivals</a>
+            </div>
+            <div class="blog">
+                <a href="">Blog</a>
+            </div>
+            <div class="contact">
+                <a href="">Contact Us</a>
+            </div>
+        </div>
+    </div>
+    {% block content %}
+    {% endblock %}
+</body>
+</html>

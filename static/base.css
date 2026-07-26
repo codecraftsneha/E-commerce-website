@@ -1,0 +1,86 @@
+*{
+    padding: 0;margin: 0;
+}
+.head_container{
+    display:flex;
+    justify-content: space-between;
+    margin:10px;
+}
+.head_container .right .link a{
+    margin-right: 15px;
+    color:black;
+    text-decoration: none;
+}
+.head_container .right .link a:hover{
+    color:#eb6c53;
+}
+.head_container .right .link a i{
+    margin-right: 5px;
+}
+.head_container .middle {
+    display: flex;
+    justify-content: space-between;
+    gap:25px;
+}
+.miselect{
+    border:1px solid black;
+    border-radius:25px ;
+}
+.head_container .middle .two_middle input{
+    padding:5px 15px 5px 15px;
+    border:1px solid black;
+    border-radius: 25px;
+    width:110%;
+    outline: none;
+}
+.head_container .middle .two_middle .searchicon i{
+    position: relative;
+    bottom: 20px;
+    left:220px;
+}
+.head_container .middle .one_middle select{
+    padding:5px 15px 5px 15px;
+    border: 1px solid black;
+    border-radius: 25px;
+    outline:none;
+}
+@media (max-width:904px) {
+    .right .symbol{
+        display:block;
+    }
+    .right .link{
+        display:none;
+    }
+}
+@media (min-width:905px) {
+    .right .symbol{
+        display:none;
+    }
+    .right .link{
+        display:block;
+    }
+}
+.base-container{
+    display: flex;
+    margin:15px;
+    gap:100px;
+}
+.base-container .hamburger{
+    display: flex;
+    gap:10px;
+}
+.base-container .hamburger .hum{
+    position: relative;
+    bottom: 2px;
+}
+.base-container .all{
+    display: flex;
+    gap:20px;
+}
+.base-container .all a,.hamburger a{
+    text-decoration: none;
+    color:black;
+}
+.base-container .all a:hover,.hamburger:hover,.browse:hover{
+    color: #eb6c53 ;
+}
