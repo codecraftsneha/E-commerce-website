@@ -2,93 +2,7 @@
 {% block link %}
 <link rel="stylesheet" href="{{url_for('static',filename='home.css')}}">
 <style>
-  .head{
-    display:flex;
-    justify-content: center;
-    border-radius: 10px;
-    height:400px;
-  }
-  .head img{
-    display:flex;
-    justify-content: center;
-    border:1px solid black;
-    max-width:2000px;
-    width:95%;
-    height:400px;
-    object-fit: cover;
-    border-radius: 10px;
-  }
-  .head .new_arr{
-    position: absolute;
-    left:100px;
-    top:180px;
-    color: #eb6c53;
-    font-size: 18px;
-  }
-  .head .elevate{
-    position: absolute;
-    left:100px;
-    top:205px;
-    font-size: 50px;
-  }
-  .head .para{
-    position: absolute;
-    left:110px;
-    top:325px;
-  }
-  .head .ahref{
-    position: absolute;
-    left:130px;
-    top:400px;
-    border:1px solid black;
-    border-radius:25px ;
-    background-color: black;
-    color:white;
-    width:140px;
-    height:40px;
-    text-decoration: none;
-    margin-left: 10px;
-  }
-  .head .ahref span{
-    display: flex;
-    justify-content: center;
-    margin-top: 8px;
-    align-items: center;
-  }
-  .right_arrow{
-    display: flex;
-    position: absolute;
-    top:300px;
-    right:45px;
-    border: 1px solid black;
-    width:30px;
-    height:30px;
-    border-radius: 25px;
-    background-color: rgb(245, 245, 245);
-  }
-  .left_arrow{
-    display: flex;
-    position: absolute;
-    top:300px;
-    left:45px;
-    border: 1px solid black;
-    width:30px;
-    height:30px;
-    border-radius: 25px;
-    background-color: rgb(245, 245, 245);
-  }
-  .right_arrow a{
-    display: flex;
-    justify-content: center;
-    margin-left: 11px;
-    margin-top: 2.5px;
-  }
-  .left_arrow a{
-    display: flex;
-    justify-content: center;
-    margin-left: 11px;
-    margin-top: 2.5px;
-  }
+  
 </style>
 {% endblock %}
 {% block title %}
@@ -97,15 +11,68 @@
 {% block content %}
 <div>
   <div class="head">
-    <img src="{{url_for('static',filename='WhatsApp Image 2026-07-26 at 6.25.19 PM.jpeg')}}">
+    <img class="slider-image" src="\static\image\WhatsApp Image 2026-07-26 at 6.25.19 PM.jpeg">
     <div>
       <div><span class="new_arr">New Arrivals</span></div>
-      <div><span class="elevate">Elevate Your <br>Lifestyle</span></div>
+      <div><span class="elevate">Elevate Your <br></span></div>
+      <div><span class="next_heading">Lifestyle</span></div>
       <div><p class="para">Discover the latest trends in fashion, electronics<br> & more. Shop now and stay ahead.</p></div>
-      <div><a class="ahref" href=""><span>Shop Now ➤</span></a></div>
-      <div class="right_arrow"><a>❯</a></div>
-      <div class="left_arrow"><a>❮</a></div>
+      <div><a class="ahref" href="">Shop Now ➤</a></div>
+      <div class="left_arrow"><button class="left_button">&#10094;</button></div>
+      <div class="right_arrow"><button class="right_button">&#10095;</button></div>
     </div>
   </div>
+  <div class="extra_info">
+    <div class="free_ship">
+      <div class="truck">
+        <i class="fa-solid fa-truck"></i>
+      </div>
+      <div class="ship">
+        <h4>Free shipping</h4>
+        <p>on order over ₹999</p>
+      </div>
+    </div>
+    <div class="line"></div>
+    <div class="easy_ret">
+      <div class="truck">
+        <i class="fa-solid fa-rotate-right"></i>
+      </div>
+      <div class="ship">
+        <h4>Easy Return</h4>
+        <p>Return within 7 days</p>
+      </div>
+    </div>
+    <div class="line"></div>
+    <div class="secure">
+      <div class="truck">
+        <i class="fa-solid fa-user-shield"></i>
+      </div>
+      <div class="ship">
+        <h4>Secure payment</h4>
+        <p>100% secure checkout</p> 
+      </div>
+    </div>
+    <div class="line"></div>
+    <div class="support">
+      <div class="truck">
+        <i class="fa-solid fa-headset"></i>
+      </div>
+      <div class="ship">
+        <h4>24/7 support</h4>
+        <p>We're here to help</p>
+      </div>
+    </div>
+  </div>
+  <div class="market">
+    <h3>Shop by Category</h3>
+    <div class="basic_market">
+      <div class="box1">
+        <img src="{{url_for('static',filename='WhatsApp Image 2026-07-28 at 3.06.55 PM.jpeg')}}">
+        <h4 class="heading">Headphone item</h4>
+        <h6 class="heading">120+ items</h6>
+      </div>
+    </div>
+  </div>
+  <script src="{{ url_for('static',filename='home.js') }}"></script>
 </div>
 {% endblock %}
